@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SokoGo – Signup</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/46d4b5431f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="hero">
+    <h1>Create An Account</h1>
+
+    <div class="signup-box">
+      <!-- Left column (form) -->
+      <div class="left-box">
+        <form action="signup.php" method="POST">
+          <input type="text" placeholder="First Name" required class="input-box">
+          <input type="text" placeholder="Last Name" required class="input-box">
+          <input type="text" placeholder="Username" required class="input-box">
+          <input type="email" placeholder="Enter Email" required class="input-box">
+          <input type="number" placeholder="Phone Number" required class="input-box">
+          <input type="password" placeholder="Create Password" required class="input-box">
+          <input type="password" placeholder="Confirm Password" required class="input-box">
+
+          <div class="terms">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I Accept The Terms & Conditions</label>
+          </div>
+
+          <button type="submit">SIGN UP <span>&#x27f6;</span></button>
+        </form>
+      </div>
+
+      <!-- Right column (social links) -->
+      <div class="right-box">
+        <a href="#" class="fb-link"><i class="fa-brands fa-facebook-f"></i> Connect with Facebook</a>
+        <a href="#" class="g-link"><i class="fa-brands fa-google"></i> Connect with Google</a>
+        <a href="#" class="tw-link"><i class="fa-brands fa-twitter"></i> Connect with Twitter</a>
+      </div>
+    </div>
+
+    <p class="login-msg">Already have an account? <a href="login.html">Login Now</a></p>
+  </div>
+</body>
+</html>
